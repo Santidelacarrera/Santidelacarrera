@@ -10,7 +10,7 @@ Mi forma de trabajar: pruebas automatizadas, documentación de lo que está veri
 Plataforma de inteligencia documental para extraer, consultar y analizar documentos mediante IA, OCR y RAG, manteniendo trazabilidad de las fuentes.
 
 **[DesarrolloIA Golf](https://github.com/Santidelacarrera/DesarrolloIA_golf.git)**  
-Proyecto de inteligencia artificial aplicada al golf, enfocado en visión computacional, análisis deportivo, estadísticas y herramientas de entrenamiento.*
+Proyecto de inteligencia artificial aplicada al golf, enfocado en visión computacional, análisis deportivo, estadísticas y herramientas de entrenamiento.
 
 **[Tareline](https://github.com/Santidelacarrera/Tareline)**  
 Herramienta para Kubernetes enfocada en optimización de costos, análisis de recursos y recomendaciones automatizadas con aprobación humana.
