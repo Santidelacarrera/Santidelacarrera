@@ -6,13 +6,58 @@ Mi forma de trabajar: pruebas automatizadas, documentación de lo que está veri
 
 ## Proyectos destacados
 
-- **[ShadowAPI Guard](https://github.com/Santidelacarrera/ShadowAPI_Guard)**: detecta APIs no documentadas, reconstruye su especificación, identifica fallas de autorización (BOLA/IDOR) y redacta datos personales antes de almacenarlos. Incluye un gateway de entrada con pruebas automatizadas.
-- **[KubeCost Auto-HPA](https://github.com/Santidelacarrera/KubeCost_Auto_HPA)**: operador de Kubernetes que escala cargas según demanda y costo. Probado con un apiserver real en pruebas; aún no validado contra una instalación real de KubeCost.
-- **[ContextRAG Engine](https://github.com/Santidelacarrera/ContextRAG_Engine)**: motor de preguntas sobre documentos que cita sus fuentes y se niega a responder cuando no tiene evidencia. En piloto controlado, no listo para documentos confidenciales.
-- **[CloudForge FinOps](https://github.com/Santidelacarrera/CloudForge_FinOps)**: orquestador que convierte datos de facturación en recomendaciones, y nunca aplica cambios sin un plan de simulación y una aprobación humana. En desarrollo local.
-- **[DOCMIND AI](https://github.com/Santidelacarrera/DOCMIND_AI)**: extracción y consulta de documentos PDF y Word con citas por página y aislamiento entre organizaciones. En piloto controlado.
-- **[Autonomous Red Teaming](https://github.com/Santidelacarrera/autonomous-red-teaming)**: plataforma defensiva de simulación de brechas (BAS) y gestión continua de exposición a amenazas (CTEM). Modela activos en un grafo, simula decisiones alineadas con MITRE ATT&CK y propone remediaciones que una persona debe aprobar. No toca infraestructura real.
-- **[Portafolio Javiera Gurruchaga](https://github.com/Santidelacarrera/Portafolio_publicidad_y_Marketing_Javi)**: sitio público y panel administrativo, hecho como regalo personal. Netlify sirve el sitio y recibe mensajes con Netlify Forms; Supabase aporta autenticación, base de datos con RLS y almacenamiento de multimedia.
+**[DOCMIND AI](https://github.com/Santidelacarrera/DOCMIND_AI)**  
+Plataforma de inteligencia documental para extraer, consultar y analizar documentos mediante IA, OCR y RAG, manteniendo trazabilidad de las fuentes.
+
+**[Tareline](https://github.com/Santidelacarrera/Tareline)**  
+Herramienta para Kubernetes enfocada en optimización de costos, análisis de recursos y recomendaciones automatizadas con aprobación humana.
+
+**[ShadowAPI Guard](https://github.com/Santidelacarrera/ShadowAPI_Guard)**  
+Proyecto de ciberseguridad para descubrir APIs no documentadas, analizar endpoints y detectar posibles vulnerabilidades de autorización.
+
+**[OmniVoice Agent](https://github.com/Santidelacarrera/omnivoice-agent)**  
+Agente de voz en tiempo real con comunicación bidireccional, procesamiento de audio, interrupciones y ejecución controlada de herramientas.
+
+**[ContextRAG Engine](https://github.com/Santidelacarrera/ContextRAG_Engine)**  
+Motor de recuperación de información que combina búsqueda semántica y tradicional, con verificación de respuestas y referencias a las fuentes.
+
+**[SentinelMesh](https://github.com/Santidelacarrera/SentinelMesh)**  
+Plataforma de ciberseguridad para monitoreo de amenazas, gestión de identidades y automatización de respuestas ante incidentes.
+
+**[SpecterFlow AI](https://github.com/Santidelacarrera/SpecterFlow-AI)**  
+Sistema de simulación de seguridad, gestión de incidentes y automatización de medidas de mitigación.
+
+**[CloudForge FinOps](https://github.com/Santidelacarrera/CloudForge_FinOps)**  
+Proyecto de análisis y optimización de costos cloud, con recomendaciones, simulaciones y aprobación antes de ejecutar cambios.
+
+**[CloudCost Optimizer](https://github.com/Santidelacarrera/CloudCost_Optimizer_FinOps_Guardrail)**  
+Herramienta para analizar costos y recursos de infraestructura cloud, aplicando políticas de gobernanza y controles de seguridad.
+
+**[Nexus Client Portal](https://github.com/Santidelacarrera/Nexus-Client-Portal)**  
+Portal B2B multiempresa para gestionar servicios, clientes, información operativa y herramientas de infraestructura.
+
+**[NexusFlow AI](https://github.com/Santidelacarrera/NexusFlow-AI)**  
+Plataforma de automatización de procesos empresariales, análisis de clientes y modelos predictivos.
+
+**[CyberLedger AI](https://github.com/Santidelacarrera/CyberLedger-AI)**  
+Proyecto que combina ciberseguridad, análisis de costos cloud y gobernanza de sistemas basados en inteligencia artificial.
+
+**[ORBIT LEGAL](https://github.com/Santidelacarrera/Crisitan-DLC_abogado)**  
+Sistema de gestión jurídica y documental orientado al contexto legal chileno, con herramientas de búsqueda, organización y análisis de documentos.
+
+## Tecnologías
+
+**Lenguajes:** Python · TypeScript · JavaScript · SQL · HTML · CSS
+
+**Backend y frontend:** FastAPI · NestJS · Node.js · React · Next.js · REST APIs · WebSockets · WebRTC
+
+**Inteligencia artificial y Machine Learning:** TensorFlow · PyTorch · XGBoost · SHAP · RAG · OCR · Computer Vision · NLP · Multi-Agent Systems
+
+**Bases de datos y búsqueda:** PostgreSQL · Redis · Supabase · Qdrant · Elasticsearch
+
+**Cloud, infraestructura y DevOps:** AWS · Azure · Google Cloud · Docker · Kubernetes · Terraform · GitHub Actions · CI/CD · Prometheus · Grafana
+
+**Ciberseguridad y arquitectura:** OpenAPI · JWT · OAuth · RBAC · Row Level Security (RLS) · OPA/Rego · BullMQ · GitOps
 
 ## Contacto
 
