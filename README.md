@@ -9,38 +9,23 @@ Mi forma de trabajar: pruebas automatizadas, documentación de lo que está veri
 **[DOCMIND AI](https://github.com/Santidelacarrera/DOCMIND_AI)**  
 Plataforma de inteligencia documental para extraer, consultar y analizar documentos mediante IA, OCR y RAG, manteniendo trazabilidad de las fuentes.
 
+**DesarrolloIA Golf**  
+Proyecto de inteligencia artificial aplicada al golf, enfocado en visión computacional, análisis deportivo, estadísticas y herramientas de entrenamiento.*
+
 **[Tareline](https://github.com/Santidelacarrera/Tareline)**  
 Herramienta para Kubernetes enfocada en optimización de costos, análisis de recursos y recomendaciones automatizadas con aprobación humana.
 
 **[ShadowAPI Guard](https://github.com/Santidelacarrera/ShadowAPI_Guard)**  
-Proyecto de ciberseguridad para descubrir APIs no documentadas, analizar endpoints y detectar posibles vulnerabilidades de autorización.
+Herramienta de ciberseguridad para descubrir APIs no documentadas, analizar endpoints e identificar posibles problemas de autorización.
 
 **[OmniVoice Agent](https://github.com/Santidelacarrera/omnivoice-agent)**  
 Agente de voz en tiempo real con comunicación bidireccional, procesamiento de audio, interrupciones y ejecución controlada de herramientas.
 
 **[ContextRAG Engine](https://github.com/Santidelacarrera/ContextRAG_Engine)**  
-Motor de recuperación de información que combina búsqueda semántica y tradicional, con verificación de respuestas y referencias a las fuentes.
+Motor de recuperación de información que combina búsqueda semántica y tradicional, verificación de respuestas y referencias a las fuentes.
 
 **[SentinelMesh](https://github.com/Santidelacarrera/SentinelMesh)**  
 Plataforma de ciberseguridad para monitoreo de amenazas, gestión de identidades y automatización de respuestas ante incidentes.
-
-**[SpecterFlow AI](https://github.com/Santidelacarrera/SpecterFlow-AI)**  
-Sistema de simulación de seguridad, gestión de incidentes y automatización de medidas de mitigación.
-
-**[CloudForge FinOps](https://github.com/Santidelacarrera/CloudForge_FinOps)**  
-Proyecto de análisis y optimización de costos cloud, con recomendaciones, simulaciones y aprobación antes de ejecutar cambios.
-
-**[CloudCost Optimizer](https://github.com/Santidelacarrera/CloudCost_Optimizer_FinOps_Guardrail)**  
-Herramienta para analizar costos y recursos de infraestructura cloud, aplicando políticas de gobernanza y controles de seguridad.
-
-**[Nexus Client Portal](https://github.com/Santidelacarrera/Nexus-Client-Portal)**  
-Portal B2B multiempresa para gestionar servicios, clientes, información operativa y herramientas de infraestructura.
-
-**[NexusFlow AI](https://github.com/Santidelacarrera/NexusFlow-AI)**  
-Plataforma de automatización de procesos empresariales, análisis de clientes y modelos predictivos.
-
-**[CyberLedger AI](https://github.com/Santidelacarrera/CyberLedger-AI)**  
-Proyecto que combina ciberseguridad, análisis de costos cloud y gobernanza de sistemas basados en inteligencia artificial.
 
 **[ORBIT LEGAL](https://github.com/Santidelacarrera/Crisitan-DLC_abogado)**  
 Sistema de gestión jurídica y documental orientado al contexto legal chileno, con herramientas de búsqueda, organización y análisis de documentos.
